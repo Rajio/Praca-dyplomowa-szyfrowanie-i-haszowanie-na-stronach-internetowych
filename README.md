@@ -268,7 +268,7 @@ Ten projekt jest prototypem stworzonym dla pracy dyplomowej inżynierskiej. Demo
 
 ## Autor
 
-Projekt stworzony w ramach pracy dyplomowej inżynierskiej.
+Projekt stworzony w ramach pracy dyplomowej inżynierskiej Kopka Yurii
 
 ## Licencja
 
